@@ -8,22 +8,22 @@ spring:
   profiles:
     active: dev
   redis:
-    host: localhost
+    host: 100.127.90.47
     port: 6379
     database: 0
-    timeout: 2000
-    jedis:
+    timeout: 5000
+    lettuce:
       pool:
-        enabled: on
+        enabled: true
         max-active: 8
         max-idle: 8
         min-idle: 0
-        max-wait: 2000
+        max-wait: 3000
   mail:
     host: smtp.qq.com
     port: 465
-    username: your@qq.com
-    password: password
+    username: 1539929060@qq.com
+    password: xlnzabfeoklkhjji
     properties:
       mail:
         smtp:

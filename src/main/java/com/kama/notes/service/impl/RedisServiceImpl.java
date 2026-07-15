@@ -35,7 +35,7 @@ public class RedisServiceImpl implements RedisService {
 
     // 判断键是否存在
     public boolean exists(String key) {
-        return Boolean.TRUE.equals(redisTemplate.hasKey(key));
+        return redisTemplate.hasKey(key);
     }
 
     // 增加计数
